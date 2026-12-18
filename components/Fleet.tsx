@@ -62,7 +62,7 @@ export default function Fleet() {
             className="mt-3 font-display text-4xl font-extrabold tracking-tight md:text-5xl"
             style={{ color: site.couleurs.fonce }}
           >
-            16 véhicules, prêts à rouler
+            {voitures.length} véhicules, prêts à rouler
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-[var(--ink-soft)]">
             Choisissez le véhicule qui vous convient et réservez-le directement
